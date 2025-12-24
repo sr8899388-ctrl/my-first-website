@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO META -->
+<title>Sky Tax Pro Private Limited | Chartered Accountant Pune</title>
+<meta name="description" content="Sky Tax Pro Private Limited - Professional Chartered Accountant services in Pune. Accounting, Taxation, GST, Audit & Compliance.">
+<meta name="keywords" content="Chartered Accountant Pune, CA Services, GST Filing, Income Tax">
+<meta name="author" content="Sky Tax Pro Private Limited">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:#0b1120;color:#e5e7eb;scroll-behavior:smooth}
+section{padding:90px 8%}
+h1,h2,h3{color:#38bdf8}
+p,li{color:#cbd5f5;line-height:1.7}
+img{width:100%;border-radius:12px}
+
+/* HEADER */
+header{
+position:fixed;top:0;width:100%;
+background:rgba(2,6,23,.95);
+display:flex;align-items:center;justify-content:space-between;
+padding:12px 8%;z-index:1000
+}
+
+/* LOGO */
+.logo{
+display:flex;align-items:center;gap:12px
+}
+.logo img{
+width:46px;
+height:auto;
+border-radius:50%;
+animation:pulse 2s infinite
+}
+.logo span{font-size:18px;font-weight:bold}
+
+@keyframes pulse{
+0%,100%{transform:scale(1)}
+50%{transform:scale(1.08)}
+}
+
+/* NAV */
+nav{display:flex;gap:18px}
+nav a{color:#cbd5f5;text-decoration:none}
+nav a:hover{color:#38bdf8}
+
+/* HERO */
+.hero{
+min-height:100vh;
+background:linear-gradient(rgba(2,6,23,.8),rgba(2,6,23,.9)),
+url("https://images.unsplash.com/photo-1554224155-6726b3ff858f") center/cover;
+display:flex;align-items:center
+}
+.hero h1{font-size:42px}
+
+/* BUTTON */
+.btn{
+margin-top:20px;padding:14px 30px;
+border:none;border-radius:30px;
+background:#38bdf8;color:#020617;
+cursor:pointer
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px
+}
+.service{
+background:#020617;padding:20px;border-radius:16px;
+cursor:pointer;transition:.4s
+}
+.service:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #38bdf8
+}
+
+/* CONTACT */
+form{max-width:520px;display:grid;gap:14px}
+input,textarea{
+padding:12px;border-radius:8px;
+border:none;background:#020617;color:white
+}
+.submit{
+background:#38bdf8;color:#020617;
+padding:14px;border:none;border-radius:8px
+}
+
+/* FLOAT BUTTONS */
+.float{
+position:fixed;right:20px;bottom:20px;
+background:#25d366;color:white;
+padding:15px;border-radius:50%;
+font-size:24px;text-decoration:none;z-index:999
+}
+.email{
+bottom:90px;background:#38bdf8;
+animation:pulse 1.5s infinite
+}
+
+/* POPUP */
+.popup{
+position:fixed;inset:0;
+background:rgba(0,0,0,.75);
+display:none;align-items:center;justify-content:center
+}
+.popup-box{
+background:#020617;padding:30px;
+border-radius:16px;max-width:420px
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">
+<img src="https://image2url.com/r2/bucket1/images/1766597283398-6615aa34-61e8-4c27-8ad0-bd683773cd56.jpg" alt="Sky Tax Pro Logo">
+<span>Sky Tax Pro Pvt. Ltd.</span>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+<div>
+<h1>Chartered Accountant & Tax Experts</h1>
+<p>Your trusted partner in accounting, taxation & compliance.</p>
+<button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Free Consultation</button>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Our CA Firm</h2>
+<p>
+Sky Tax Pro Private Limited provides comprehensive Chartered Accountant services for individuals,
+firms and companies with accuracy, compliance and integrity.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services Provided by Chartered Accountants</h2>
+<div class="services">
+
+<div class="service" onclick="openPopup('Accounting & Bookkeeping')">
+<h3>Accounting & Bookkeeping</h3>
+<ul>
+<li>Books of accounts</li>
+<li>Finalization</li>
+<li>Balance Sheet & P&L</li>
+</ul>
+</div>
+
+<div class="service" onclick="openPopup('Taxation Services')">
+<h3>Taxation Services</h3>
+<ul>
+<li>ITR Filing</li>
+<li>Tax Planning</li>
+<li>Income Tax Notices</li>
+</ul>
+</div>
+
+<div class="service" onclick="openPopup('GST Services')">
+<h3>GST Services</h3>
+<ul>
+<li>Registration</li>
+<li>Returns (GSTR-1, 3B)</li>
+<li>Audit & Compliance</li>
+</ul>
+</div>
+
+<div class="service" onclick="openPopup('Audit & Assurance')">
+<h3>Audit & Assurance</h3>
+<ul>
+<li>Statutory Audit</li>
+<li>Internal Audit</li>
+<li>Tax Audit</li>
+</ul>
+</div>
+
+<div class="service" onclick="openPopup('Corporate Services')">
+<h3>Company & Corporate Services</h3>
+<ul>
+<li>Company / LLP Incorporation</li>
+<li>ROC Compliance</li>
+<li>Director Compliances</li>
+</ul>
+</div>
+
+<div class="service" onclick="openPopup('Financial Advisory')">
+<h3>Financial & Business Advisory</h3>
+<ul>
+<li>Financial Planning</li>
+<li>Project Reports</li>
+<li>CMA Data</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📞 9370868530 | 📧 skytaxproprivatelimited@gmail.com</p>
+<p>PUNE 📍 OFFICE, NO 47, 1ST FLOOR, KUMAR Prestige Point, Shukrawar Peth, Pune-411002</p>
+
+<form onsubmit="sendInquiry(event)">
+<input id="name" required placeholder="Your Name">
+<input id="phone" required placeholder="Mobile Number">
+<textarea id="msg" required placeholder="Your Inquiry"></textarea>
+<button class="submit">Send Inquiry</button>
+</form>
+
+<br>
+<iframe src="https://www.google.com/maps?q=Prestige%20Point%20Shukrawar%20Peth%20Pune&output=embed"
+width="100%" height="300" style="border:0;"></iframe>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-box">
+<h3 id="popupText"></h3>
+<button onclick="popup.style.display='none'">Close</button>
+</div>
+</div>
+
+<!-- FLOAT BUTTONS -->
+<a class="float" href="https://wa.me/919370868530" target="_blank">💬</a>
+<a class="float email" href="mailto:skytaxproprivatelimited@gmail.com">✉</a>
+
+<script>
+function openPopup(text){
+popupText.innerText=text;
+popup.style.display="flex";
+}
+
+function sendInquiry(e){
+e.preventDefault();
+let text=`Name:${name.value}%0APhone:${phone.value}%0AMessage:${msg.value}`;
+window.open(`https://wa.me/919370868530?text=${text}`,"_blank");
+window.location.href=`mailto:skytaxproprivatelimited@gmail.com?subject=Website Inquiry&body=${text}`;
+}
+</script>
+
+</body>
+</html>
